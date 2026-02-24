@@ -6,7 +6,7 @@ Application web permettant de créer un Yearbook scolaire.
  Technologies utilisées
 - HTML
 - CSS
-- JavaScript
+- Python
 
 Objectif
 Développer une application front-end interactive.
